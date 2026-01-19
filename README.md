@@ -117,22 +117,18 @@ See [docs/inference_optimization.md](docs/inference_optimization.md) for details
 
 ![Latency Comparison](outputs/figures/latency_comparison.png)
 
-### Attention Visualization
-We visualize the **Self-Attention Maps** to understand the model's focus. Unlike CNN saliency maps effectively showing gradients, these maps show direct weight connectivity.
-
-![Attention Map](outputs/figures/attention_map.png)
-
 ---
 
 ## 👤 Author
 
-**Furkan Karakaya**
-AI & Computer Vision Engineer
+**Furkan Karakaya**  
+AI & Computer Vision Engineer  
 
-📧 [se.furkankarakaya@gmail.com](mailto:se.furkankarakaya@gmail.com)
+📧 se.furkankarakaya@gmail.com  
+
+---
+
+⭐ If this project helps your workflow or research, consider starring the repository. 
 
 ---
 
-⭐ If this project helps your workflow or research, consider starring the repository.
-
----
