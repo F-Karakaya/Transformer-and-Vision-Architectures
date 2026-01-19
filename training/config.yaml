@@ -1,0 +1,28 @@
+experiment_name: "cifar10_comparison"
+dataset:
+  name: "cifar10"
+  root: "./data"
+  batch_size: 128
+  num_workers: 4
+  resize_size: 32  # 32 for CNN, can be 32/224 for ViT depending on variant
+
+training:
+  epochs: 2 # Short for demo, increase for real results
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  log_interval: 10
+  device: "cuda" # or "cpu"
+
+models:
+  cnn:
+    name: "resnet18"
+    pretrained: false
+  
+  vit:
+    img_size: 32
+    patch_size: 4
+    embed_dim: 192
+    depth: 9
+    num_heads: 3
+    mlp_ratio: 4.
+    drop_rate: 0.1
